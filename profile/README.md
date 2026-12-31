@@ -17,10 +17,12 @@
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><img src="pictures/dancing.png" alt="Dudu the monkey dances with headphones on" width="160"><br><b>Music</b><br>Press play. It dances.</td>
-<td width="25%" align="center" valign="top"><img src="pictures/meeting.png" alt="Dudu holds up a sign that says 5m" width="160"><br><b>Meetings</b><br>Five minutes to go? It holds up a sign.</td>
-<td width="25%" align="center" valign="top"><img src="pictures/focusing.png" alt="Dudu wears glasses and reads a book" width="160"><br><b>Focus</b><br>You focus. It reads.</td>
-<td width="25%" align="center" valign="top"><img src="pictures/working.png" alt="Dudu works on a laptop" width="160"><br><b>Claude Code</b><br>It works along, and waves when a session needs you.</td>
+<td width="50%" align="center" valign="top"><img src="pictures/dancing.png" alt="Dudu the monkey dances with headphones on" width="160"><br><b>Music</b><br>Press play. It dances.</td>
+<td width="50%" align="center" valign="top"><img src="pictures/meeting.png" alt="Dudu holds up a sign that says 5m" width="160"><br><b>Meetings</b><br>Five minutes to go? It holds up a sign.</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="pictures/focusing.png" alt="Dudu wears glasses and reads a book" width="160"><br><b>Focus</b><br>You focus. It reads.</td>
+<td width="50%" align="center" valign="top"><img src="pictures/working.png" alt="Dudu works on a laptop" width="160"><br><b>Claude Code</b><br>It works along, and waves when a session needs you.</td>
 </tr>
 </table>
 
